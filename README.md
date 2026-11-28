@@ -1,5 +1,7 @@
 # Codex Harness
 
+English | [Español](README.es.md)
+
 Reusable specification-driven development (SDD) harness for developers using
 Codex in Git repositories. It keeps specifications, human approval, implementation,
 verification, and independent review in a resumable workflow. Target applications
