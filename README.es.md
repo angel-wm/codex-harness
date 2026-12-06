@@ -2,11 +2,15 @@
 
 [English](README.md) | Español
 
+[![Pruebas del harness en master](https://github.com/angel-wm/codex-harness/actions/workflows/tests.yml/badge.svg?branch=master&event=push)](https://github.com/angel-wm/codex-harness/actions/workflows/tests.yml?query=branch%3Amaster+event%3Apush) [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requisitos-previos)
+
 Harness reutilizable de desarrollo guiado por especificaciones (SDD) para desarrolladores que usan Codex en repositorios Git. Organiza las especificaciones, la aprobación humana, la implementación, la verificación y la revisión independiente en un flujo que se puede reanudar. Las aplicaciones de destino pueden usar cualquier lenguaje; el harness requiere Python 3.11 o posterior y Git.
 
 Comienza por la [instalación](#instalación-en-un-repositorio-de-destino) y después consulta el [flujo SDD de dos turnos](#flujo-sdd-de-dos-turnos). Para instalaciones existentes, consulta [mantenimiento y recuperación](#mantenimiento-y-recuperación). Los detalles internos están en el [diseño aprobado](docs/codex-native-sdd-harness-adaptation.md#template-and-control-plane-design).
 
 ## Variantes mantenidas
+
+[![Instantánea modular v2-modular](https://img.shields.io/badge/Instant%C3%A1nea%20modular-v2--modular-6e40c9)](https://github.com/angel-wm/codex-harness/releases/tag/v2-modular)
 
 Esta rama, `master`, es la línea modular: `harnessctl.py` conserva una interfaz estable y la lógica del plano de control se distribuye en `harness_core/`. La rama `legacy/monolithic` conserva la línea monolítica original, con la lógica principal concentrada en `harnessctl.py`.
 

@@ -2,6 +2,8 @@
 
 English | [Español](README.es.md)
 
+[![Harness tests on master](https://github.com/angel-wm/codex-harness/actions/workflows/tests.yml/badge.svg?branch=master&event=push)](https://github.com/angel-wm/codex-harness/actions/workflows/tests.yml?query=branch%3Amaster+event%3Apush) [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#prerequisites)
+
 Reusable specification-driven development (SDD) harness for developers using
 Codex in Git repositories. It keeps specifications, human approval, implementation,
 verification, and independent review in a resumable workflow. Target applications
@@ -13,6 +15,8 @@ see [maintenance and recovery](#maintenance-and-recovery). For internals, see
 [the approved design](docs/codex-native-sdd-harness-adaptation.md#template-and-control-plane-design).
 
 ## Maintained variants
+
+[![Modular snapshot v2-modular](https://img.shields.io/badge/Modular%20snapshot-v2--modular-6e40c9)](https://github.com/angel-wm/codex-harness/releases/tag/v2-modular)
 
 This branch, `master`, is the modular line: `harnessctl.py` remains the stable
 facade while the control-plane logic is distributed across `harness_core/`.
