@@ -1,0 +1,18 @@
+name: Sync RDR
+on:
+  schedule:
+    - cron: '19 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['.github/workflows/rdr-sync.yml']
+
+permissions:
+  contents: write
+concurrency:
+  group: rdr-sync
+  cancel-in-progress: false
+
+jobs:
+  update:
+    uses: angel-wm/repository-documentation-readability/.github/workflows/rdr-release.yml@9f7fbc97149e24c5eeacebe413b7b999f46bb59b
