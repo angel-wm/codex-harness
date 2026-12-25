@@ -6,6 +6,10 @@ for installation and operation, and the canonical files under `template/` for
 current executable behavior and agent contracts. Future-tense passages below
 record the original design intent, not unfinished functionality.
 
+For proposed changes to the harness itself, see the [improvement backlog](improvement-backlog.md).
+It tracks decisions and implementation evidence separately from the feature queue
+installed in target repositories.
+
 ## Summary
 
 Build `codex-harness` as the source repository for a reusable, English-language template under `template/`. The reference repository remains untouched. The template will support the Codex desktop app and Codex CLI, use ChatGPT authentication without API keys, and work with target applications written in any language; only the harness control plane will require Python 3.11+ standard library.
